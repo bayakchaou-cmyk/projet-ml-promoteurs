@@ -1,0 +1,4 @@
+venv/
+.venv/
+genomic_benchmarks/
+__pycache__/

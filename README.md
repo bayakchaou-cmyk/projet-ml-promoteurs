@@ -12,7 +12,7 @@ avec le jeu de données Genomic Benchmarks (human_nontata_promoters).
 | Modèle | Accuracy | AUC |
 |---|---|---|
 | Régression logistique | 0.826 | 0.899 |
-| CNN (10 époques) | 0.883 | 0.950 |
+| CNN (30 époques) | 0.917 | 0.976 |
 | Random forest | 0.890 | 0.982 |
 
 Figures : voir le dossier `figures/`.
@@ -20,6 +20,7 @@ Figures : voir le dossier `figures/`.
 ## Limites
 - CNN entraîné peu d'époques, sans réglage d'hyperparamètres.
 - Un seul jeu de données, une seule séparation train/test.
+- CNN entraîné 30 époques, sans réglage d'hyperparamètres ; la loss d'entraînement est très basse (0,04), ce qui suggère un début de surapprentissage.
 
 ## Reproduire
 ```

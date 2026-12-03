@@ -16,6 +16,8 @@ avec le jeu de données Genomic Benchmarks (human_nontata_promoters).
 | Random forest | 0.890 | 0.982 |
 
 Figures : voir le dossier `figures/`.
+![ROC](figures/roc_curves.png)
+![CNN](figures/cnn_training.png)
 
 ## Limites
 - CNN entraîné peu d'époques, sans réglage d'hyperparamètres.
